@@ -22,6 +22,10 @@ try {
   New-Item -ItemType Directory -Force $target | Out-Null
   Copy-Item -Force -LiteralPath (Join-Path $build 'UpdateHubTrial.exe') -Destination $target
 
+  # This release is the one that fails: the service is replaced already, the tray icon is not
+  Write-Output '::step fail half way, on purpose'
+  throw 'v0.3.0 fails on purpose, with half of its files copied'
+
   Write-Output "::step copy the tray icon to $target"
   Copy-Item -Force -LiteralPath (Join-Path $build 'UpdateHubTrialTray.exe') -Destination $target
 }

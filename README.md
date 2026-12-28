@@ -10,4 +10,4 @@ and whether it runs as administrator. It does nothing useful, and is deleted aft
 
 It is compiled on the PC with the C# compiler that Windows has. It downloads nothing.
 
-This release is a good one.
+This release fails half way, on purpose: the version before it has to be put back.
