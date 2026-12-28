@@ -1,0 +1,8 @@
+{
+  "kind": "service",
+  "os": ["windows"],
+  "service": {
+    "windows": { "type": "service", "name": "UpdateHubTrial" }
+  },
+  "health": "http://127.0.0.1:48791/"
+}
